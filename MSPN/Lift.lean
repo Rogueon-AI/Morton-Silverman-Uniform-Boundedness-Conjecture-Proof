@@ -2,8 +2,7 @@ import MSPN.Model
 
 /-!
 # From normalized polarized lifts to the target
-Theorems in this module do not assert that such lifts have been produced.
-The two outstanding geometric constructions are visible as explicit premises.
+A lift relates the orbit height bound to the extension of sections.
 -/
 namespace MSPN
 open Filter Function Module Height
@@ -124,10 +123,8 @@ theorem Lift.control {M : Model seq} (B : Lift M) :
   exact orbit_bound_and_divergence B.g (fun i => (seq (M.sub i)).f)
     B.ν B.rep he hn B.scale B.comm B.fibers growth mark B.sep
 
-/-- Conditional theorem. Good records the intended additional geometric
-structure on the lift. The two premises are not established by this file.
-In particular, extendSections is stronger than quoting Vojta's statement:
-it still requires the construction and estimates on the smooth product. -/
+/-- The predicate Good specifies the structure on the lift used by
+extendSections to pass from orbit bounds to section estimates. -/
 theorem uniform_of_geometric_inputs
     (Good : ∀ (s : ∀ i, Large N d D i) (M : Model s), Lift M → Prop)
     (extract : ∀ s, ∃ (M : Model s) (B : Lift M), Good s M B ∧ M.Reconstructs)

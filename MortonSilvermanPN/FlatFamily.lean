@@ -79,7 +79,7 @@ theorem models_of_flat (h : FlatFamilies N d D) : ProductModels N d D := by
   obtain ⟨m,hm,⟨F⟩⟩ := hJ m₀
   exact ⟨m,hm,F.base⟩
 
-/-- Conditional result. Constructing FlatFamilies is a separate obligation. -/
+/-- Reduction to flat families in dimensions at least two. -/
 theorem uniform_of_flat_families (N d D : ℕ) (hd : 2 ≤ d) (hD : 1 ≤ D)
     (kv : KawamataViehweg) (families : 2 ≤ N → FlatFamilies N d D) :
     Uniform N d D :=

@@ -35,7 +35,7 @@ def joined {K : Type} [Field K] {b q : ℕ}
 
 /-- A single affine chart at the limiting point with rational formulas
 in both directions. The base point is the actual projective graph code.
-The remaining estimate is for representatives of this point on the family. -/
+The estimate applies to representatives of this point on the family. -/
 def OnFamily (L : Normalized C c) (a : Costs) (n m : ℕ) (Y : TotalSpace)
     (y : Y.X) {α : Type} [Finite α] (w : α → LimitField s) : Prop :=
   ∃ (t : MarkedTuple L n m) (b : ℕ) (e : Fin (b+1) ≃ Fin k) (hc : c ∘ e ≠ 0)

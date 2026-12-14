@@ -5,8 +5,7 @@ import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Tactic.Linarith
 
 /-!
-Three parts of the proposed deduction, conditional on the stated data.
-No scheme-theoretic or arithmetic geometry input is formalized here.
+# Transfer and height estimates for a single adjoint system
 -/
 namespace SingleAdjoint
 

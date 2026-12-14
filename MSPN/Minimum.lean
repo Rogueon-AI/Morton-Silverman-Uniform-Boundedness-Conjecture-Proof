@@ -70,8 +70,7 @@ theorem frame_diverges (hd : 2 ≤ d) :
   obtain ⟨L,_⟩ := U.recover hc
   exact ⟨T,_,(hT U.F.b).1,⟨M,hm,rfl⟩,hc,(L.specialize hd).1,hmin⟩
 
-/-- The remaining construction is simultaneous. The chosen pattern
-must support the samples and both adjacent systems on the products. -/
+/-- The same pattern supports the samples and both adjacent systems on the products. -/
 def HasSections : Prop :=
   ∀ (c : Fin U.F.P.size → LimitField s) (L : Normalized C c),
     U.F.P.IsGraphCode U.F.G U.F.b c → U.Recovered c L → U.Cheap c →

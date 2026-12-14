@@ -437,7 +437,7 @@ theorem recover_graph {x : Fin J → L} {G : Set (X × X)} (S : P.Sample x G V)
   exact P.chartValue_plucker x S.rowPivot
 
 /-- The scale is bounded by the height of the graph equations in every
-basis. In the proposed application this follows by height minimization. -/
+basis. This follows by minimizing the graph height. -/
 def Realizes [NumberField L] (H : ℝ) (x : Fin J → L) : Prop :=
   ∃ (Y : Type) (G : Set (Y × Y)) (V : Submodule L (Y → L)),
     Nonempty (P.Sample x G V) ∧

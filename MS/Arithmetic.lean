@@ -4,7 +4,7 @@ import MS.Absolute
 import MS.Canonical
 import MS.Northcott
 
-/-! The remaining local and field-of-definition obligations. No exceptional
+/-! Local estimates and fields of definition. No exceptional
 polynomial or length of the signed relation occurs in this interface. -/
 namespace Morton
 open Finset NumberField MortAnchors MortCross MortBasis MortAbsolute

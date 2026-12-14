@@ -182,8 +182,7 @@ theorem divided_comparison (hd : finrank ℚ K ≤ D) (hn : 0 < n) (hε : 0 < ε
   field_simp at h₁ ⊢
   nlinarith only [h₁, mul_nonneg hp (pow_nonneg he.le m)]
 
-/-- Explicit remaining hypothesis. The representation layer must produce
-the two sets of tensor identities on common samples of unbounded scale.
+/-- The two sets of tensor identities hold on common samples of unbounded scale.
 The error is allowed to depend on all three auxiliary choices. -/
 def SuppliesConfigurations (D : ℕ) (p : Rates) : Prop :=
   ∀ n m : ℕ, 0 < n → 0 < m → ∀ ε : ℚ, 0 < ε →

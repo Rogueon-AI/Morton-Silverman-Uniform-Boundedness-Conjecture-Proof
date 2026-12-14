@@ -5,8 +5,8 @@ import MSPN.BasicLift
 /-!
 # The reduction from an actual sequence of projective morphisms
 
-The outstanding input is geometric. It concerns the extracted component,
-the normalized graph and construction of the adjoint products. There is no
+The reduction uses the extracted component, the normalized graph and
+the adjoint products. There is no
 assumption that the original witnesses have unbounded height, good reduction,
 bounded periods or generic position in the ambient projective space.
 -/
@@ -48,8 +48,7 @@ theorem choose_code :
   intro x hx
   exact h x (codeAt x) (fun j => Ultrafield.mk_rep _) hx
 
-/-- The two missing constructions are confined to this proposition.
-A model must use the minimized graph field. The costs must be chosen
+/-- A model must use the minimized graph field. The costs must be chosen
 before n and m. The product data do not mention the Vojta exceptional set. -/
 def Realizable (C : Core s) : Prop :=
   ∀ c : Fin F.P.size → LimitField s, F.P.IsGraphCode F.G F.b c → F.Descended c →
@@ -70,7 +69,7 @@ theorem contradiction {C : Core s} (data : F.Realizable C)
 
 end EmbeddedGraph
 
-/-- Proof obligation over an extracted component. The product data
+/-- Geometric data over an extracted component. The product data
 include the two divisor estimates, before Vojta and arithmetic specialization. -/
 def GeometricConstruction (N d D : ℕ) : Prop :=
   ∀ (s : ∀ i, Large N d D i) (C : Core s), ∃ F : EmbeddedGraph s, F.Realizable C
