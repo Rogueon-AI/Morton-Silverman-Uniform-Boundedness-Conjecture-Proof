@@ -1,0 +1,15 @@
+/.lake/
+/.lake-packages/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+*.trace
+*.log
+*.zip
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
